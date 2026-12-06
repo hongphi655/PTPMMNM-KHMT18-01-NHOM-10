@@ -1,0 +1,7 @@
+.env
+app-php/vendor/
+service-python/.venv/
+service-python/__pycache__/
+service-python/app/__pycache__/
+service-python/tests/__pycache__/
+.pytest_cache/
